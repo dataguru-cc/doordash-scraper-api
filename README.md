@@ -8,7 +8,7 @@ Scrape DoorDash with a JSON API. This repo has working Python examples for DataG
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [DoorDash Restaurant Details](#doordash-restaurant-details) | Get a DoorDash restaurant from its URL, including cuisine tags, rating and review count, price level, address and coordinates, phone, website, opening and delivery hours, ordering status, service options, photos, the full menu with prices and photos, and recent reviews. | $0.0022 | [https://dataguru.cc/apis/doordash-restaurant-details/](https://dataguru.cc/apis/doordash-restaurant-details/) |
+| [DoorDash Restaurant Details](#doordash-restaurant-details) | Get a DoorDash restaurant from its URL, including cuisine tags, rating and review count, price level, address and coordinates, phone, website, opening and delivery hours, ordering status, service options, photos, the full menu with prices and photos, and recent reviews. | $0.0012 | [https://dataguru.cc/apis/doordash-restaurant-details/](https://dataguru.cc/apis/doordash-restaurant-details/) |
 | [DoorDash Restaurant Search](#doordash-restaurant-search) | Find top DoorDash restaurants delivering in a US city, optionally for a cuisine, dish or name, with ratings, review counts, price level, categories, address, coordinates, delivery time and fee, popular dishes with prices and recent reviews. | $0.0012 | [https://dataguru.cc/apis/doordash-restaurant-search/](https://dataguru.cc/apis/doordash-restaurant-search/) |
 
 ## Quick start
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a DoorDash restaurant from its URL, including cuisine tags, rating and review count, price level, address and coordinates, phone, website, opening and delivery hours, ordering status, service options, photos, the full menu with prices and photos, and recent reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/doordash/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/doordash-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/doordash-restaurant-details/
